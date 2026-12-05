@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Official personal portfolio of Chayan Talukder. Explore my academic journey, technical interests, projects and ideas.">
+
+<meta name="author" content="Chayan Talukder">
+
+<title>Chayan Talukder | Personal Portfolio</title>
+
+<style>
+
+:root {
+
+    --bg: #080e1b;
+
+    --card: #111d30;
+
+    --blue: #60a5fa;
+
+    --white: #f8fafc;
+
+    --muted: #a9b7ca;
+
+    --border: #263750;
+
+}
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    background: var(--bg);
+
+    color: var(--white);
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.7;
+
+}
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+header {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    background: rgba(8,14,27,.96);
+
+    border-bottom: 1px solid var(--border);
+
+    padding: 18px 8%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.logo {
+
+    color: var(--blue);
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+}
+
+nav {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 22px;
+
+}
+
+nav a {
+
+    font-size: 14px;
+
+    color: var(--muted);
+
+    transition: .3s;
+
+}
+
+nav a:hover {
+
+    color: var(--blue);
+
+}
+
+.hero {
+
+    min-height: 85vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+    background:
+
+    radial-gradient(ellipse at top, #18345b 0%, transparent 65%);
+
+}
+
+.profile {
+
+    width: 125px;
+
+    height: 125px;
+
+    border-radius: 50%;
+
+    border: 3px solid var(--blue);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: var(--card);
+
+    color: var(--blue);
+
+    font-size: 38px;
+
+    font-weight: bold;
+
+    margin-bottom: 25px;
+
+}
+
+.hero .welcome {
+
+    color: var(--blue);
+
+    letter-spacing: 3px;
+
+    font-size: 13px;
+
+    text-transform: uppercase;
+
+}
+
+.hero h1 {
+
+    font-size: clamp(38px, 7vw, 65px);
+
+    margin: 12px 0;
+
+}
+
+.hero h1 span {
+
+    color: var(--blue);
+
+}
+
+.hero p {
+
+    max-width: 700px;
+
+    color: var(--muted);
+
+    margin: 15px 0 28px;
+
+}
+
+.btn {
+
+    background: #2563eb;
+
+    color: white;
+
+    padding: 13px 25px;
+
+    border-radius: 7px;
+
+    display: inline-block;
+
+    transition: .3s;
+
+}
+
+.btn:hover {
+
+    background: #3b82f6;
+
+    transform: translateY(-3px);
+
+}
+
+section {
+
+    padding: 85px 10%;
+
+    scroll-margin-top: 70px;
+
+}
+
+.section-label {
+
+    color: var(--blue);
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+
+}
+
+.section-title {
+
+    font-size: 34px;
+
+    margin: 8px 0 30px;
+
+}
+
+.description {
+
+    max-width: 800px;
+
+    color: var(--muted);
+
+}
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 22px;
+
+    margin-top: 30px;
+
+}
+
+.card {
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    transition: .3s;
+
+}
+
+.card:hover {
+
+    border-color: var(--blue);
+
+    transform: translateY(-5px);
+
+}
+
+.card h3 {
+
+    color: var(--blue);
+
+    margin-bottom: 10px;
+
+}
+
+.card p {
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+}
+
+.timeline {
+
+    border-left: 2px solid var(--blue);
+
+    margin: 35px 0 0 10px;
+
+    padding-left: 30px;
+
+}
+
+.timeline-item {
+
+    position: relative;
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    padding: 23px;
+
+    border-radius: 10px;
+
+    margin-bottom: 25px;
+
+}
+
+.timeline-item::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: -39px;
+
+    top: 28px;
+
+    width: 14px;
+
+    height: 14px;
+
+    background: var(--blue);
+
+    border-radius: 50%;
+
+}
+
+.timeline-item h3 {
+
+    color: var(--blue);
+
+    margin-bottom: 7px;
+
+}
+
+.status {
+
+    display: inline-block;
+
+    margin-top: 10px;
+
+    color: #86efac;
+
+    font-size: 12px;
+
+    border: 1px solid #28734d;
+
+    padding: 4px 10px;
+
+    border-radius: 20px;
+
+}
+
+.tag {
+
+    display: inline-block;
+
+    background: #1d3556;
+
+    color: #bfdbfe;
+
+    border-radius: 5px;
+
+    padding: 7px 12px;
+
+    font-size: 13px;
+
+    margin: 5px 3px;
+
+}
+
+.project-number {
+
+    color: #60a5fa;
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+}
+
+.contact-box {
+
+    background: linear-gradient(135deg, #142b49, #111d30);
+
+    border: 1px solid var(--border);
+
+    border-radius: 15px;
+
+    padding: 40px;
+
+    text-align: center;
+
+}
+
+footer {
+
+    background: #060a13;
+
+    border-top: 1px solid var(--border);
+
+    text-align: center;
+
+    padding: 25px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+}
+
+@media(max-width: 700px) {
+
+    header {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+    nav {
+
+        justify-content: center;
+
+        gap: 12px;
+
+    }
+
+    nav a {
+
+        font-size: 12px;
+
+    }
+
+    section {
+
+        padding: 65px 7%;
+
+    }
+
+    .section-title {
+
+        font-size: 28px;
+
+    }
+
+    .contact-box {
+
+        padding: 25px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">CHAYAN.</div>
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#education">Education</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+</header>
+
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div class="profile">CT</div>
+
+    <div class="welcome">Welcome to my personal portfolio</div>
+
+    <h1>Hello, I'm <span>Chayan Talukder</span></h1>
+
+    <p>
+
+        A Computer Science and Engineering student with
+
+        a passion for technology, programming, cybersecurity,
+
+        and continuous learning.
+
+    </p>
+
+    <a href="#about" class="btn">Explore My Journey</a>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="section-label">Introduction</div>
+
+    <h2 class="section-title">About Me</h2>
+
+    <p class="description">
+
+        I am Chayan Talukder, a student with a strong interest
+
+        in computing, technology, and the evolving digital world.
+
+        I completed my Foundation in Computing at Taylor's
+
+        University, Malaysia, and I am currently pursuing a
+
+        Bachelor of Science with Honours in Computer Science
+
+        and Engineering at the University of Strathclyde,
+
+        Glasgow, Scotland.
+
+        My interests include programming, cybersecurity,
+
+        problem-solving, and understanding how complex
+
+        digital systems operate.
+
+        I believe that knowledge becomes meaningful when
+
+        it is transformed into practical skills through
+
+        curiosity, experimentation, and continuous learning.
+
+    </p>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <div class="section-label">Academic Background</div>
+
+    <h2 class="section-title">My Education</h2>
+
+    <p class="description">
+
+        My academic journey has taken me through different
+
+        educational environments and learning experiences.
+
+    </p>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <h3>Cambrian School</h3>
+
+            <p>Bangladesh</p>
+
+            <p>Secondary Education — Class 10</p>
+
+            <span class="status">Completed</span>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <h3>Dhanmondi Ideal College</h3>
+
+            <p>Bangladesh</p>
+
+            <p>Higher Secondary Certificate (HSC)</p>
+
+            <p>Science Background</p>
+
+            <span class="status">Completed</span>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <h3>Taylor's University</h3>
+
+            <p>Malaysia</p>
+
+            <p>Foundation in Computing</p>
+
+            <span class="status">Completed</span>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <h3>University of Strathclyde</h3>
+
+            <p>Glasgow, Scotland</p>
+
+            <p>BSc (Hons) Computer Science and Engineering</p>
+
+            <span class="status">Currently Pursuing</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <div class="section-label">Technical Interests</div>
+
+    <h2 class="section-title">Skills & Interests</h2>
+
+    <p class="description">
+
+        I am continuously developing my technical knowledge
+
+        and exploring different areas of computing.
+
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>HTML</h3>
+
+            <p>Building structured web pages and digital content.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>CSS</h3>
+
+            <p>Designing responsive and visually appealing websites.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Programming</h3>
+
+            <p>Learning programming logic and computational thinking.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Cybersecurity</h3>
+
+            <p>Exploring digital security and ethical hacking concepts.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Problem Solving</h3>
+
+            <p>Developing analytical thinking and logical reasoning.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Technology</h3>
+
+            <p>Exploring emerging technologies and computing systems.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <div class="section-label">My Work</div>
+
+    <h2 class="section-title">Featured Projects</h2>
+
+    <p class="description">
+
+        These projects represent my practical learning
+
+        experiences and interest in website development.
+
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="project-number">01</div>
+
+            <h3>Football Fan Club</h3>
+
+            <p>
+
+                A football community website developed
+
+                using HTML and CSS. It includes information
+
+                about football events, fan activities,
+
+                and community engagement.
+
+            </p>
+
+            <div style="margin-top:15px">
+
+                <span class="tag">HTML</span>
+
+                <span class="tag">CSS</span>
+
+                <span class="tag">Web Design</span>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="project-number">02</div>
+
+            <h3>Ashbourne Polo Society</h3>
+
+            <p>
+
+                A society website project focused on
+
+                presenting the society's identity,
+
+                information, activities, and content
+
+                through a structured web interface.
+
+            </p>
+
+            <div style="margin-top:15px">
+
+                <span class="tag">HTML</span>
+
+                <span class="tag">CSS</span>
+
+                <span class="tag">Responsive Design</span>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="project-number">03</div>
+
+            <h3>Personal Portfolio</h3>
+
+            <p>
+
+                My own digital portfolio, created to
+
+                present my academic background,
+
+                technical interests, projects,
+
+                and professional journey.
+
+            </p>
+
+            <div style="margin-top:15px">
+
+                <span class="tag">HTML</span>
+
+                <span class="tag">CSS</span>
+
+                <span class="tag">GitHub Pages</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="contact-box">
+
+        <div class="section-label">Get In Touch</div>
+
+        <h2 class="section-title">Let's Connect</h2>
+
+        <p class="description" style="margin: auto auto 25px;">
+
+            Thank you for visiting my personal portfolio.
+
+            I am always interested in learning, exchanging
+
+            ideas, and exploring opportunities in technology.
+
+        </p>
+
+        <p style="color:var(--muted)">
+
+            More projects and achievements will be added
+
+            as my academic and professional journey continues.
+
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>
+
+        © 2026 Chayan Talukder.
+
+        All Rights Reserved.
+
+    </p>
+
+    <p>Designed with curiosity and a passion for technology.</p>
+
+</footer>
+
+<script>
+
+    console.log("Welcome to Chayan Talukder's Portfolio!");
+
+    document.querySelectorAll('nav a').forEach(link => {
+
+        link.addEventListener('click', function() {
+
+            console.log("Navigating to " + this.textContent);
+
+        });
+
+    });
+
+</script>
+
+</body>
+
+</html>
